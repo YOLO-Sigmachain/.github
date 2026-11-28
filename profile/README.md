@@ -9,7 +9,7 @@ YOLO SigmaChain is a planned proof-of-work blockchain forked from the Ergo node 
 | | |
 |---|---|
 | Block time | 30 seconds |
-| Block reward | 75 YOLO for the first year, halved each year for five more years, then 1.5 YOLO per block |
+| Block reward | 37.5 YOLO for the first year, 18.75 for the second, 9.375 for the third, then 4.6875 YOLO per block for about 22 more years |
 | Total supply | 177,291,451 YOLO |
 | Reward split | 93% miner, 4% treasury, 3% liquidity fund, enforced by the emission contract |
 | Premine | None. No founders allocation |

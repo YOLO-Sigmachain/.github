@@ -2,7 +2,15 @@
 
 YOLO SigmaChain is a planned proof-of-work blockchain forked from the Ergo node at v6.0.8. It uses Autolykos v2, the same proof-of-work as Ergo. Contracts are written in ErgoScript, with Sigma 6.0 active from the first block.
 
-**Status: no public network exists.** The node, the contracts, the explorer and the wallets run on private test chains only. There is no testnet to join, no download and nothing to buy.
+**Status: a public testnet has been running since 2 December 2026. There is no mainnet.** Testnet coins have no value, the testnet may be reset, and there is nothing to buy. No node or wallet build for the testnet has been published, and the public node source cannot follow it yet, so you cannot run your own node on it. You can read the chain and submit transactions through the addresses below.
+
+## The public testnet
+
+| | |
+|---|---|
+| Explorer | <https://testnet-explorer.yolochain.org> |
+| Node API, a limited set of routes | <https://testnet-node.yolochain.org/info> |
+| Seed node | `testnet-seed.yolochain.org:9120` |
 
 ## At a glance
 
@@ -19,12 +27,13 @@ The full parameter table is in the [yolo-contracts README](https://github.com/YO
 
 ## Repositories
 
-Seven of the eight are forks. They are published as forks so that every change from the original project can be seen in GitHub's compare view. Each fork's README starts with what it changes and which upstream commit it starts from.
+Seven of the nine repositories below are forks. They are published as forks so that every change from the original project can be seen in GitHub's compare view. Each fork's README starts with what it changes and which upstream commit it starts from.
 
 | Repository | What it is | Fork of |
 |---|---|---|
 | [yolo-contracts](https://github.com/YOLO-Sigmachain/yolo-contracts) | The five contracts that exist from the first block, their tests, the fund signing tool, and the guides | Not a fork |
-| [yolo-node](https://github.com/YOLO-Sigmachain/yolo-node) | The node | [ergoplatform/ergo](https://github.com/ergoplatform/ergo) |
+| [yolo-peg](https://github.com/YOLO-Sigmachain/yolo-peg) | Draft contracts, version 0, for a peg between YOLO and Ergo. Not in service | Not a fork |
+| [yolo-node](https://github.com/YOLO-Sigmachain/yolo-node) | The node. The source on `main` cannot follow the public testnet yet: it has an older mining rule | [ergoplatform/ergo](https://github.com/ergoplatform/ergo) |
 | [yolo-explorer](https://github.com/YOLO-Sigmachain/yolo-explorer) | Block explorer: indexer, API and web frontend | [arkadianet/kadia-explorer](https://github.com/arkadianet/kadia-explorer) |
 | [yolo-wallet-web](https://github.com/YOLO-Sigmachain/yolo-wallet-web) | Browser extension wallet | [nautls/nautilus-wallet](https://github.com/nautls/nautilus-wallet) |
 | [yolo-graphql](https://github.com/YOLO-Sigmachain/yolo-graphql) | The GraphQL server the web wallet calls | [nautls/ergo-graphql](https://github.com/nautls/ergo-graphql) |
@@ -32,7 +41,7 @@ Seven of the eight are forks. They are published as forks so that every change f
 | [yolo-wallet-mobile](https://github.com/YOLO-Sigmachain/yolo-wallet-mobile) | Mobile and desktop wallet | [minotaur-ergo/minotaur-wallet](https://github.com/minotaur-ergo/minotaur-wallet) |
 | [yolo-sigma-rust](https://github.com/YOLO-Sigmachain/yolo-sigma-rust) | The signing library the mobile wallet bundles, with the YOLO address prefix added | [ergoplatform/sigma-rust](https://github.com/ergoplatform/sigma-rust) |
 
-No wallet build and no node build has been released. The wallets are not in any app store or extension store.
+No wallet build and no node build for the public testnet has been released. The one release of yolo-node is a test build for a private devnet on your own machine. The wallets are not in any app store or extension store.
 
 ## Where to start
 
@@ -45,7 +54,7 @@ No wallet build and no node build has been released. The wallets are not in any 
 
 ## What has been tested, and what does not exist yet
 
-Both lists are kept in the [yolo-contracts README](https://github.com/YOLO-Sigmachain/yolo-contracts#what-has-been-tested). In short: each contract has its own test suite, and a GPU has mined a private test chain at the launch settings. A public testnet, published builds, seed nodes, a hosted explorer and the final signer keys for the two funds do not exist yet.
+Both lists are kept in the [yolo-contracts README](https://github.com/YOLO-Sigmachain/yolo-contracts#what-has-been-tested). In short: each contract has its own test suite, and a GPU mines the public testnet. Node and wallet builds for the testnet, node source that can follow it, a faucet, a mainnet and the final signer keys for the two funds do not exist yet.
 
 ## Licences
 

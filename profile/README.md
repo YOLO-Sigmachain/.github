@@ -2,7 +2,7 @@
 
 YOLO SigmaChain is a planned proof-of-work blockchain forked from the Ergo node at v6.0.8. It uses Autolykos v2, the same proof-of-work as Ergo. Contracts are written in ErgoScript, with Sigma 6.0 active from the first block.
 
-**Status: a public testnet has been running since 2 December 2026. There is no mainnet.** Testnet coins have no value, the testnet may be reset, and there is nothing to buy. No node or wallet build for the testnet has been published, and the public node source cannot follow it yet, so you cannot run your own node on it. You can read the chain and submit transactions through the addresses below.
+**Status: a public testnet has been running since 2 December 2026. There is no mainnet.** Testnet coins have no value, the testnet may be reset, and there is nothing to buy. No node or wallet build for the testnet has been published, and the public node source cannot follow it yet, so you cannot run your own node on it. You can look at the chain in the explorer, and make a limited set of queries and submit transactions through the node API below.
 
 ## The public testnet
 
